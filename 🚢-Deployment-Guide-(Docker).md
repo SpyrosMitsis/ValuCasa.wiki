@@ -3,8 +3,8 @@ This guide shows you how to deploy the ValuCasa backend using the prebuilt Docke
 🔗 Docker Hub: [spyrosmitsis/house-predict](https://hub.docker.com/r/spyrosmitsis/house-predict)
 
 🧱 Prerequisites
+
 Make sure Docker is installed on your system:
-📦 Install Docker
 
 🚀 Step 1: Pull and Run the Docker Image
 You can deploy the backend instantly with:
